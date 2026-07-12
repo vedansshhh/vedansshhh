@@ -32,7 +32,7 @@ Real-time radar-style distance detection system using a servo motor and IR senso
 **[YorkU Parking Booking System](https://github.com/vedansshhh)** — `Java` `UML` `Software Design`
 Team-built parking management system with full use case, activity, sequence, and class diagrams; core modules for booking, payments, and account management with OOP design principles.
 
-> 💡 *Update the links above once each project repo is public — pin these three on your profile for max recruiter visibility.*
+
 
 ---
 
