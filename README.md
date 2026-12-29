@@ -1,69 +1,50 @@
-<h1 align="center">Hi 👋, I'm Vedansh Patel</h1>
-<h3 align="center">Computer Science Student @ York University | Backend Developer | ML Enthusiast</h3>
+<img src="assets/banner.svg" width="100%" alt="Vedansh Patel. Turning large datasets into decisions. Computer Science at York University, Toronto.">
 
 <p align="center">
-🎓 CS (Honours) student building backend systems, ML pipelines, and embedded projects •
-🚀 Interned as a Software Developer working on REST APIs, payment integrations, and Python/Flask backends •
-🌱 Currently exploring machine learning and embedded systems in depth
+  <a href="https://www.linkedin.com/in/vedansh-patel-862a78249/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://public.tableau.com/app/profile/vedansh.patel4798"><img src="https://img.shields.io/badge/Tableau%20Public-0F766E?style=for-the-badge" alt="Tableau Public"></a>
+  <a href="mailto:vedansh.patel@outlook.com"><img src="https://img.shields.io/badge/Email-B45309?style=for-the-badge" alt="Email"></a>
 </p>
 
----
+## 👋 Hi, I'm Vedansh
 
-### 🛠️ Tech Stack
+I'm a Computer Science (Honours) student who likes questions with a decision at the end: which transfers to review, which loans to approve, which product to launch. I answer them with SQL, Python and Tableau.
 
-**Languages:** ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)
+🎯 **Looking for data analyst internships and co-ops.**
 
-**Frameworks:** ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) ![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?logo=bootstrap&logoColor=white)
-
-**ML & Data:** ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/-XGBoost-blue) ![pandas](https://img.shields.io/badge/-pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C)
-
-**Tools:** ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?logo=visualstudiocode&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white)
-
----
-
-### 🚀 Featured Projects
-
-**[Loan Default Prediction](https://github.com/vedansshhh/loan-default-prediction)** — `Python` `SQL` `DuckDB` `scikit-learn` `Streamlit` `Tableau`
-Which borrowers default, and which loans are worth approving? SQL analysis of 255,347 loans and a logistic regression model (ROC AUC 0.753 on unseen loans, close to gradient boosting). Declining the riskiest 29% of loans avoids 62% of defaults. [View the Tableau dashboard](https://public.tableau.com/app/profile/vedansh.patel4798/viz/loan_dashboard_17979294719900/LoanDefaultDashboard).
-
-**[Traffic Light Radar Scanner](https://github.com/vedansshhh)** — `Arduino` `Embedded C` `PWM` `ADC` `UART`
-Real-time radar-style distance detection system using a servo motor and IR sensor, with PWM-based servo control, ADC sensing, LED zone indicators, and live UART data streaming.
-
-**[YorkU Parking Booking System](https://github.com/vedansshhh)** — `Java` `UML` `Software Design`
-Team-built parking management system with full use case, activity, sequence, and class diagrams; core modules for booking, payments, and account management with OOP design principles.
-
-
-
----
-
-### 💼 Experience Highlights
-
-- **Software Developer Intern @ Cinovic Technologies LLP** — Shipped 3+ REST APIs (Node.js/Express), cutting response latency 25%; integrated a third-party payment gateway; wrote Jest tests achieving 85% coverage.
-- **Software Developer Intern @ Paperchase Business Services** — Integrated Telnyx virtual number API to automate OTP across 5+ services (40% faster auth); resolved 20+ backend issues in Python/Flask.
-
----
-
-### 📊 GitHub Stats
+## 📊 Featured projects
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=vedansshhh&show_icons=true&theme=radical" alt="Vedansh's GitHub Stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vedansshhh&theme=radical" alt="GitHub Streak" height="165"/>
+  <a href="https://github.com/vedansshhh/fraud-detection-aml"><img src="assets/fraud.svg" width="32%" alt="Fraud detection: reviewing 2.2% of transfers catches 74% of laundering"></a>
+  <a href="https://github.com/vedansshhh/loan-default-prediction"><img src="assets/loans.svg" width="32%" alt="Loan default: declining 29% of loans avoids 62% of defaults"></a>
+  <a href="https://github.com/vedansshhh/coffee-taste-test-study"><img src="assets/coffee.svg" width="32%" alt="Coffee taste test: 37% of tasters chose Coffee D"></a>
 </p>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedansshhh&layout=compact&theme=radical" alt="Top Languages"/>
-</p>
+- **[Fraud Detection AML](https://github.com/vedansshhh/fraud-detection-aml):** scored 5 million simulated bank transfers for money-laundering risk and worked out how many analysts to assign. [Dashboard](https://public.tableau.com/app/profile/vedansh.patel4798/viz/aml_dashboard/AMLAlertDashboard)
+- **[Loan Default Prediction](https://github.com/vedansshhh/loan-default-prediction):** analysed 255,347 loans and built a model to decide which ones to approve. [Dashboard](https://public.tableau.com/app/profile/vedansh.patel4798/viz/loan_dashboard_17979294719900/LoanDefaultDashboard)
+- **[Coffee Taste Test Study](https://github.com/vedansshhh/coffee-taste-test-study):** turned ratings from 3,719 tasters into a launch recommendation. [Slides and workbook](https://vedansshhh.github.io/coffee-taste-test-study/)
 
----
+## 💻 Software projects
 
-### 🌐 Connect with Me
+- **[YorkU Parking System](https://github.com/vedansshhh/YorkUParkingSystem):** a Java desktop app for booking and paying for campus parking, with 163 automated tests. Group project.
+- **[SQL Query Plan Analysis](https://github.com/vedansshhh/sql-query-plan-analysis):** how PostgreSQL runs queries on a 10-million-row table, and when it stops using an index.
+- **[IMSort](https://github.com/vedansshhh/IMSort):** a Java program that sorts files too large to fit in memory.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/vedansh-patel-862a78249)
-[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](mailto:vedansh.patel@outlook.com)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/vedansshhh)
+## 💼 Experience
 
----
+- **Software Developer Intern, Cinovic Technologies LLP:** built REST APIs with Node.js and Express, integrated a payment gateway and wrote automated tests with Jest.
+- **Software Developer Intern, Paperchase Business Services:** automated one-time passcodes with the Telnyx API and fixed backend issues in Python and Flask.
 
-💬 **Ask me about:** backend API design, ML pipelines, or embedded systems
-🌱 **Currently learning:** advanced machine learning & French
-⚡ **Fun fact:** I build everything from payment gateways to radar scanners — full-stack in more ways than one.
+## 🛠️ Tech stack
+
+**Data**
+
+![SQL](https://img.shields.io/badge/SQL-1E293B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTEyIDJjNSAwIDkgMS41MDAgOSAzLjUwMFMxNyA5IDEyIDkgMyA3LjUwMCAzIDUuNTAwIDcgMiAxMiAyek0zIDhjMiAyIDUgMyA5IDNzNy0xIDktM3Y0YzAgMi00IDMuNTAwLTkgMy41MDBTMyAxNCAzIDEyek0zIDE1YzIgMiA1IDMgOSAzczctMSA5LTN2NGMwIDItNCAzLTkgM3MtOS0xLTktM3oiLz48L3N2Zz4%3D&logoColor=38BDF8) ![Python](https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=4B8BBE) ![pandas](https://img.shields.io/badge/pandas-1E293B?style=for-the-badge&logo=pandas&logoColor=E70488) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1E293B?style=for-the-badge&logo=scikitlearn&logoColor=F7931E) ![Excel](https://img.shields.io/badge/Excel-1E293B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzIxQTM2NiI%2BPHBhdGggZD0iTTMgM2g4djVIM3pNMTMgM2g4djVoLTh6TTMgMTBoOHY0SDN6TTEzIDEwaDh2NGgtOHpNMyAxNmg4djVIM3pNMTMgMTZoOHY1aC04eiIvPjwvc3ZnPg%3D%3D&logoColor=21A366)
+
+**Dashboards and databases**
+
+![Tableau](https://img.shields.io/badge/Tableau-1E293B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0U5NzYyNyI%2BPHBhdGggZD0iTTMgMTNoNHY4SDN6TTEwIDhoNHYxM2gtNHpNMTcgM2g0djE4aC00eiIvPjwvc3ZnPg%3D%3D&logoColor=E97627) ![Streamlit](https://img.shields.io/badge/Streamlit-1E293B?style=for-the-badge&logo=streamlit&logoColor=FF4B4B) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=for-the-badge&logo=postgresql&logoColor=699ECA) ![DuckDB](https://img.shields.io/badge/DuckDB-1E293B?style=for-the-badge&logo=duckdb&logoColor=FFF000)
+
+**Software**
+
+![Java](https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=F89820) ![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E) ![Flask](https://img.shields.io/badge/Flask-1E293B?style=for-the-badge&logo=flask&logoColor=FFFFFF) ![Git](https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=F05032)
