@@ -23,8 +23,8 @@
 
 ### 🚀 Featured Projects
 
-**[Loan Default Prediction](https://github.com/vedansshhh)** — `Python` `scikit-learn` `XGBoost`
-Machine learning pipeline predicting loan default risk on large, imbalanced financial datasets — includes a from-scratch logistic regression implementation validated against scikit-learn, with ROC-AUC/F1 evaluation and key risk-driver analysis (credit score, LTV, income, DTI).
+**[Loan Default Prediction](https://github.com/vedansshhh/loan-default-prediction)** — `Python` `SQL` `DuckDB` `scikit-learn` `Streamlit` `Tableau`
+Which borrowers default, and which loans are worth approving? SQL analysis of 255,347 loans and a logistic regression model (ROC AUC 0.753 on unseen loans, close to gradient boosting). Declining the riskiest 29% of loans avoids 62% of defaults. [View the Tableau dashboard](https://public.tableau.com/app/profile/vedansh.patel4798/viz/loan_dashboard_17979294719900/LoanDefaultDashboard).
 
 **[Traffic Light Radar Scanner](https://github.com/vedansshhh)** — `Arduino` `Embedded C` `PWM` `ADC` `UART`
 Real-time radar-style distance detection system using a servo motor and IR sensor, with PWM-based servo control, ADC sensing, LED zone indicators, and live UART data streaming.
