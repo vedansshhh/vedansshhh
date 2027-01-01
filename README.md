@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Vedansh Patel. Turning large datasets into decisions. Computer Science at York University, Toronto.">
+<img src="assets/banner.svg" width="100%" alt="Vedansh Patel. Software, data and AI. Computer Science graduate, York University, Toronto.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vedansh-patel-862a78249/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -8,11 +8,13 @@
 
 ## 👋 Hi, I'm Vedansh
 
-I'm a Computer Science (Honours) graduate of York University who likes questions with a decision at the end: which transfers to review, which loans to approve, which product to launch. I answer them with SQL, Python and Tableau.
+I'm a Computer Science (Honours) graduate of York University. I build software, analyze data and train models, mostly with Python, Java and SQL.
 
-🎯 **Looking for data analyst roles.**
+<p align="center">
+  <img src="assets/open-to-work.svg" width="620" alt="Open to software, data and AI roles">
+</p>
 
-## 📊 Featured projects
+## 📊 Data and machine learning
 
 <p align="center">
   <a href="https://github.com/vedansshhh/fraud-detection-aml"><img src="assets/fraud.svg" width="32%" alt="Fraud detection: reviewing 2.2% of transfers catches 74% of laundering"></a>
@@ -20,20 +22,27 @@ I'm a Computer Science (Honours) graduate of York University who likes questions
   <a href="https://github.com/vedansshhh/coffee-taste-test-study"><img src="assets/coffee.svg" width="32%" alt="Coffee taste test: 37% of tasters chose Coffee D"></a>
 </p>
 
-- **[Fraud Detection AML](https://github.com/vedansshhh/fraud-detection-aml):** scored 5 million simulated bank transfers for money-laundering risk and worked out how many analysts to assign. [Dashboard](https://public.tableau.com/app/profile/vedansh.patel4798/viz/aml_dashboard/AMLAlertDashboard)
-- **[Loan Default Prediction](https://github.com/vedansshhh/loan-default-prediction):** analysed 255,347 loans and built a model to decide which ones to approve. [Dashboard](https://public.tableau.com/app/profile/vedansh.patel4798/viz/loan_dashboard_17979294719900/LoanDefaultDashboard)
-- **[Coffee Taste Test Study](https://github.com/vedansshhh/coffee-taste-test-study):** turned ratings from 3,719 tasters into a launch recommendation. [Slides and workbook](https://vedansshhh.github.io/coffee-taste-test-study/)
+- **[Fraud Detection AML](https://github.com/vedansshhh/fraud-detection-aml):** scores 5 million simulated bank transfers for money-laundering risk, with an alert pipeline built for AWS and tested locally. [Dashboard](https://public.tableau.com/app/profile/vedansh.patel4798/viz/aml_dashboard/AMLAlertDashboard)
+- **[Loan Default Prediction](https://github.com/vedansshhh/loan-default-prediction):** a model trained on public loan data that decides which loans to approve, tested on 51,070 unseen loans. [Dashboard](https://public.tableau.com/app/profile/vedansh.patel4798/viz/loan_dashboard_17979294719900/LoanDefaultDashboard)
+- **[Coffee Taste Test Study](https://github.com/vedansshhh/coffee-taste-test-study):** turns ratings from 3,719 tasters into a launch recommendation. [Slides and workbook](https://vedansshhh.github.io/coffee-taste-test-study/)
 
-## 💻 Software projects
+## 💻 Software and systems
 
-- **[YorkU Parking System](https://github.com/vedansshhh/YorkUParkingSystem):** a Java desktop app for booking and paying for campus parking, with 163 automated tests. Group project.
+<p align="center">
+  <a href="https://github.com/vedansshhh/YorkUParkingSystem"><img src="assets/parking.svg" width="32%" alt="Parking system: 163 automated tests, all passing"></a>
+  <a href="https://github.com/vedansshhh/cpu-scheduling-simulator"><img src="assets/schedulers.svg" width="32%" alt="CPU schedulers: five algorithms compared by average wait"></a>
+  <a href="https://github.com/vedansshhh/IMSort"><img src="assets/imsort.svg" width="32%" alt="External sort: 1.77 million numbers sorted with a 94 KB buffer"></a>
+</p>
+
+- **[YorkU Parking System](https://github.com/vedansshhh/YorkUParkingSystem):** a Java desktop app for booking and paying for campus parking. Group project.
+- **[CPU Scheduling Simulator](https://github.com/vedansshhh/cpu-scheduling-simulator):** five scheduling algorithms in C, compared by waiting, turnaround and response time.
+- **[IMSort](https://github.com/vedansshhh/IMSort):** sorts files too large to fit in memory, written in Java.
 - **[SQL Query Plan Analysis](https://github.com/vedansshhh/sql-query-plan-analysis):** how PostgreSQL runs queries on a 10-million-row table, and when it stops using an index.
-- **[IMSort](https://github.com/vedansshhh/IMSort):** a Java program that sorts files too large to fit in memory.
 
 ## 💼 Experience
 
-- **Software Developer Intern, Cinovic Technologies LLP:** built REST APIs with Node.js and Express, integrated a payment gateway and wrote automated tests with Jest.
-- **Software Developer Intern, Paperchase Business Services:** automated one-time passcodes with the Telnyx API and fixed backend issues in Python and Flask.
+- **Software Developer Intern, Cinovic Technologies LLP** (May to Sept 2024): built REST APIs with Node.js and Express, integrated a payment gateway and wrote automated tests with Jest.
+- **Data Analyst Intern, Paperchase Business Services** (May to Sept 2023): automated a manual verification process, traced the causes of reported operational issues and analyzed API performance data.
 
 ## 🛠️ Tech stack
 
